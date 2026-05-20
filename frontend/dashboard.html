@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - BlogHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">BlogHub</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html" id="navDashboard">Dashboard</a>
+        <a href="#" id="navLogout2">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="dashboard-header">
+      <div>
+        <h1>My Dashboard</h1>
+        <p id="userGreeting">Welcome back!</p>
+      </div>
+      <button class="btn btn-primary" id="newPostBtn">+ New Post</button>
+    </div>
+
+    <div id="newPostForm" class="post-form-card" style="display:none">
+      <h3>Create New Post</h3>
+      <form id="postForm">
+        <div class="form-group">
+          <label for="postTitle">Title</label>
+          <input type="text" id="postTitle" placeholder="Post title" required>
+        </div>
+        <div class="form-group">
+          <label for="postContent">Content</label>
+          <textarea id="postContent" rows="8" placeholder="Write your post content here..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="postImage">Image URL (optional)</label>
+          <input type="url" id="postImage" placeholder="https://example.com/image.jpg">
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Publish</button>
+          <button type="button" class="btn btn-secondary" id="cancelPostBtn">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+    <section class="section">
+      <h2 class="section-title">My Posts</h2>
+      <div id="myPostsContainer">
+        <div class="loading">Loading your posts...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 BlogHub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

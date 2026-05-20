@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post - BlogHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">BlogHub</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html" id="navLogin">Login</a>
+        <a href="register.html" id="navRegister">Register</a>
+        <a href="dashboard.html" id="navDashboard" style="display:none">Dashboard</a>
+        <a href="#" id="navLogout" style="display:none">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="postContainer">
+      <div class="loading">Loading post...</div>
+    </div>
+
+    <section class="section comments-section" id="commentsSection" style="display:none">
+      <h2 class="section-title">Comments</h2>
+      <div id="commentsContainer"></div>
+      <div id="commentFormContainer" style="display:none">
+        <form id="commentForm">
+          <div class="form-group">
+            <label for="commentContent">Leave a comment</label>
+            <textarea id="commentContent" rows="3" placeholder="Share your thoughts..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Post Comment</button>
+        </form>
+      </div>
+      <div id="commentLoginPrompt">
+        <p><a href="login.html">Sign in</a> to leave a comment.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 BlogHub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

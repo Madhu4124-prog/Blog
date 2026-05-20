@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlogHub - Share Your Ideas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">BlogHub</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html" id="navLogin">Login</a>
+        <a href="register.html" id="navRegister">Register</a>
+        <a href="dashboard.html" id="navDashboard" style="display:none">Dashboard</a>
+        <a href="#" id="navLogout" style="display:none">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Welcome to BlogHub</h1>
+    <p>Discover stories, share ideas, and connect with writers from around the world.</p>
+    <a href="register.html" class="btn btn-primary btn-lg">Get Started</a>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2 class="section-title">Latest Posts</h2>
+      <div id="postsContainer" class="posts-grid">
+        <div class="loading">Loading posts...</div>
+      </div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 BlogHub. Built with passion.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
